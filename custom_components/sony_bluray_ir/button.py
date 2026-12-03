@@ -37,9 +37,9 @@ def _button(
 
 BUTTON_DESCRIPTIONS: tuple[SonyBlurayIrButtonEntityDescription, ...] = (
     _button(SonyBlurayCode.POWER),
-    # Unconfirmed discrete codes; enable them to try them on your player.
-    _button(SonyBlurayCode.POWER_ON, enabled=False),
-    _button(SonyBlurayCode.POWER_OFF, enabled=False),
+    # Discrete codes that still need testing on real players; see the README.
+    _button(SonyBlurayCode.POWER_ON),
+    _button(SonyBlurayCode.POWER_OFF),
     _button(SonyBlurayCode.EJECT),
     _button(SonyBlurayCode.PLAY),
     _button(SonyBlurayCode.PAUSE),

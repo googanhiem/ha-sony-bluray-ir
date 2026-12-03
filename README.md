@@ -126,10 +126,19 @@ All entities belong to one device, **Sony Blu-ray Player**.
 - **Pause is a toggle** on Sony players (a second press resumes), so pausing
   a player that is already *Paused* sends nothing.
 - There is no volume: the volume keys on Sony Blu-ray remotes control the TV.
-- The discrete **Power on** (`0x2E`) and **Power off** (`0x2F`) codes follow
-  the numbering Sony uses on its TVs and receivers, but no capture confirms
-  them for Blu-ray players. Their buttons are disabled; enable them to try
-  them, and please report whether they work.
+
+### Discrete power on/off: needs testing
+
+> [!WARNING]
+> The **Power on** (`0x2E`) and **Power off** (`0x2F`) buttons **require
+> testing**. They follow the numbering Sony uses for discrete power on its TVs
+> and receivers, but no capture confirms them for Blu-ray players, so they may
+> do nothing on yours.
+
+Try them with the player on and off, and please
+[open an issue](https://github.com/googanhiem/ha-sony-bluray-ir/issues) saying
+whether they work and on which model. Until they are confirmed, the media
+player's turn on and turn off use the **Power** toggle, which is confirmed.
 
 ### Sending a key that has no button
 
@@ -174,13 +183,13 @@ The *Source* column says where each code comes from:
 - **Flipper**: captures of 14 Sony Blu-ray remotes in
   [Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) (`Blu-Ray/Sony`).
 - **assumed**: Sony's usual code for the key, not confirmed for Blu-ray
-  players.
+  players. See [Discrete power on/off: needs testing](#discrete-power-onoff-needs-testing).
 
 | Button | Enabled by default | Command | Source |
 | --- | --- | --- | --- |
 | Power | yes | `0x15` | HA + irdb + Flipper |
-| Power on | no | `0x2E` | assumed |
-| Power off | no | `0x2F` | assumed |
+| Power on | yes | `0x2E` | assumed, **needs testing** |
+| Power off | yes | `0x2F` | assumed, **needs testing** |
 | Eject | yes | `0x16` | HA + irdb + Flipper |
 | Play | yes | `0x1A` | HA + irdb + Flipper |
 | Pause | yes | `0x19` | HA + irdb + Flipper |

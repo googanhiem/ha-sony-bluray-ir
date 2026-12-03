@@ -41,8 +41,6 @@ async def test_entities_created(
     assert len(entries) == len(BUTTON_DESCRIPTIONS)
     disabled = {entry.entity_id for entry in entries if entry.disabled_by}
     assert disabled == {
-        f"{PREFIX}_power_on",
-        f"{PREFIX}_power_off",
         f"{PREFIX}_sen",
         f"{PREFIX}_favorites",
         *(f"{PREFIX}_{i}" for i in range(10)),
@@ -53,6 +51,8 @@ async def test_entities_created(
     ("entity_id", "expected_code"),
     [
         (f"{PREFIX}_power", SonyBlurayCode.POWER),
+        (f"{PREFIX}_power_on", SonyBlurayCode.POWER_ON),
+        (f"{PREFIX}_power_off", SonyBlurayCode.POWER_OFF),
         (f"{PREFIX}_eject", SonyBlurayCode.EJECT),
         (f"{PREFIX}_top_menu", SonyBlurayCode.TOP_MENU),
         (f"{PREFIX}_pop_up_menu", SonyBlurayCode.POP_UP_MENU),
