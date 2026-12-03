@@ -1,0 +1,267 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This Blu-ray player has already been configured with this infrared entity.",
+      "no_infrared_entities": "No infrared emitter or receiver entities were found. Set up an integration that provides one (for example ESPHome) first.",
+      "reconfigure_successful": "Re-configuration was successful"
+    },
+    "error": {
+      "missing_infrared_entity": "Select an infrared emitter or receiver."
+    },
+    "step": {
+      "user": {
+        "title": "Set up Sony Blu-ray player",
+        "description": "Select at least one infrared emitter or receiver to use with your Sony Blu-ray player.",
+        "data": {
+          "model": "Model",
+          "infrared_entity_id": "Infrared emitter",
+          "infrared_receiver_entity_id": "Infrared receiver"
+        },
+        "data_description": {
+          "model": "Optional: the model number, e.g. UBP-X700. Only used to name the device.",
+          "infrared_entity_id": "The infrared emitter used to send commands to the player.",
+          "infrared_receiver_entity_id": "Optional: an infrared receiver that picks up the original Sony remote, so its key presses show up as events."
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Sony Blu-ray player",
+        "description": "Change the model and infrared entities used by your Sony Blu-ray player.",
+        "data": {
+          "model": "Model",
+          "infrared_entity_id": "Infrared emitter",
+          "infrared_receiver_entity_id": "Infrared receiver"
+        },
+        "data_description": {
+          "model": "Optional: the model number, e.g. UBP-X700. Only used to name the device.",
+          "infrared_entity_id": "The infrared emitter used to send commands to the player.",
+          "infrared_receiver_entity_id": "Optional: an infrared receiver that picks up the original Sony remote, so its key presses show up as events."
+        }
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "power": {
+        "name": "Power"
+      },
+      "power_on": {
+        "name": "Power on"
+      },
+      "power_off": {
+        "name": "Power off"
+      },
+      "eject": {
+        "name": "Eject"
+      },
+      "play": {
+        "name": "Play"
+      },
+      "pause": {
+        "name": "Pause"
+      },
+      "stop": {
+        "name": "Stop"
+      },
+      "rewind": {
+        "name": "Rewind"
+      },
+      "fast_forward": {
+        "name": "Fast forward"
+      },
+      "previous": {
+        "name": "Previous"
+      },
+      "next": {
+        "name": "Next"
+      },
+      "top_menu": {
+        "name": "Top menu"
+      },
+      "pop_up_menu": {
+        "name": "Pop up/Menu"
+      },
+      "home": {
+        "name": "Home"
+      },
+      "options": {
+        "name": "Options"
+      },
+      "return": {
+        "name": "Return"
+      },
+      "up": {
+        "name": "Up"
+      },
+      "down": {
+        "name": "Down"
+      },
+      "left": {
+        "name": "Left"
+      },
+      "right": {
+        "name": "Right"
+      },
+      "ok": {
+        "name": "OK"
+      },
+      "display": {
+        "name": "Display"
+      },
+      "subtitle": {
+        "name": "Subtitle"
+      },
+      "audio": {
+        "name": "Audio"
+      },
+      "red": {
+        "name": "Red"
+      },
+      "green": {
+        "name": "Green"
+      },
+      "yellow": {
+        "name": "Yellow"
+      },
+      "blue": {
+        "name": "Blue"
+      },
+      "netflix": {
+        "name": "Netflix"
+      },
+      "sen": {
+        "name": "SEN"
+      },
+      "favorites": {
+        "name": "Favorites"
+      },
+      "num_0": {
+        "name": "0"
+      },
+      "num_1": {
+        "name": "1"
+      },
+      "num_2": {
+        "name": "2"
+      },
+      "num_3": {
+        "name": "3"
+      },
+      "num_4": {
+        "name": "4"
+      },
+      "num_5": {
+        "name": "5"
+      },
+      "num_6": {
+        "name": "6"
+      },
+      "num_7": {
+        "name": "7"
+      },
+      "num_8": {
+        "name": "8"
+      },
+      "num_9": {
+        "name": "9"
+      }
+    },
+    "event": {
+      "received_command": {
+        "name": "Received command",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "power": "Power",
+              "power_on": "Power on",
+              "power_off": "Power off",
+              "eject": "Eject",
+              "play": "Play",
+              "pause": "Pause",
+              "stop": "Stop",
+              "rewind": "Rewind",
+              "fast_forward": "Fast forward",
+              "previous": "Previous",
+              "next": "Next",
+              "top_menu": "Top menu",
+              "pop_up_menu": "Pop up/Menu",
+              "home": "Home",
+              "options": "Options",
+              "return": "Return",
+              "up": "Up",
+              "down": "Down",
+              "left": "Left",
+              "right": "Right",
+              "ok": "OK",
+              "display": "Display",
+              "subtitle": "Subtitle",
+              "audio": "Audio",
+              "red": "Red",
+              "green": "Green",
+              "yellow": "Yellow",
+              "blue": "Blue",
+              "netflix": "Netflix",
+              "sen": "SEN",
+              "favorites": "Favorites",
+              "num_0": "0",
+              "num_1": "1",
+              "num_2": "2",
+              "num_3": "3",
+              "num_4": "4",
+              "num_5": "5",
+              "num_6": "6",
+              "num_7": "7",
+              "num_8": "8",
+              "num_9": "9",
+              "unknown": "Unknown"
+            }
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_sirc": {
+      "message": "Invalid Sony SIRC code: {error}."
+    }
+  },
+  "services": {
+    "send_sirc": {
+      "name": "Send SIRC code",
+      "description": "Sends a raw Sony SIRC code to the player, for keys that have no button.",
+      "fields": {
+        "address": {
+          "name": "Address",
+          "description": "SIRC device address, as shown by the received command event."
+        },
+        "address_bits": {
+          "name": "Address bits",
+          "description": "5 for 12-bit, 8 for 15-bit or 13 for 20-bit SIRC."
+        },
+        "command": {
+          "name": "Command",
+          "description": "SIRC command (0-127)."
+        },
+        "frames": {
+          "name": "Frames",
+          "description": "How many times the frame is repeated. Sony devices need at least 3."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Blu-ray player options",
+        "description": "Choose how Home Assistant keeps the player's state. Track physical remote only appears when an infrared receiver is set up, and is greyed out while Update state is off.",
+        "data": {
+          "update_state": "Update state",
+          "track_physical_remote": "Track physical remote"
+        },
+        "data_description": {
+          "update_state": "Automatically updates the device's state in Home Assistant when IR commands are sent. Turn this off if its state cannot be reliably tracked.",
+          "track_physical_remote": "The device's included remote control will update the state in Home Assistant. Note: sometimes button presses may be missed, causing the device to go out of sync."
+        }
+      }
+    }
+  }
+}

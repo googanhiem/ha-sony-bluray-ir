@@ -1,0 +1,139 @@
+{
+  "entity": {
+    "button": {
+      "power": {
+        "default": "mdi:power"
+      },
+      "power_on": {
+        "default": "mdi:power-on"
+      },
+      "power_off": {
+        "default": "mdi:power-off"
+      },
+      "eject": {
+        "default": "mdi:eject"
+      },
+      "play": {
+        "default": "mdi:play"
+      },
+      "pause": {
+        "default": "mdi:pause"
+      },
+      "stop": {
+        "default": "mdi:stop"
+      },
+      "rewind": {
+        "default": "mdi:rewind"
+      },
+      "fast_forward": {
+        "default": "mdi:fast-forward"
+      },
+      "previous": {
+        "default": "mdi:skip-previous"
+      },
+      "next": {
+        "default": "mdi:skip-next"
+      },
+      "top_menu": {
+        "default": "mdi:menu"
+      },
+      "pop_up_menu": {
+        "default": "mdi:menu-open"
+      },
+      "home": {
+        "default": "mdi:home"
+      },
+      "options": {
+        "default": "mdi:dots-horizontal"
+      },
+      "return": {
+        "default": "mdi:keyboard-return"
+      },
+      "up": {
+        "default": "mdi:arrow-up"
+      },
+      "down": {
+        "default": "mdi:arrow-down"
+      },
+      "left": {
+        "default": "mdi:arrow-left"
+      },
+      "right": {
+        "default": "mdi:arrow-right"
+      },
+      "ok": {
+        "default": "mdi:checkbox-blank-circle-outline"
+      },
+      "display": {
+        "default": "mdi:information-outline"
+      },
+      "subtitle": {
+        "default": "mdi:subtitles"
+      },
+      "audio": {
+        "default": "mdi:translate"
+      },
+      "red": {
+        "default": "mdi:alpha-r-circle"
+      },
+      "green": {
+        "default": "mdi:alpha-g-circle"
+      },
+      "yellow": {
+        "default": "mdi:alpha-y-circle"
+      },
+      "blue": {
+        "default": "mdi:alpha-b-circle"
+      },
+      "netflix": {
+        "default": "mdi:netflix"
+      },
+      "sen": {
+        "default": "mdi:web"
+      },
+      "favorites": {
+        "default": "mdi:star"
+      },
+      "num_0": {
+        "default": "mdi:numeric-0"
+      },
+      "num_1": {
+        "default": "mdi:numeric-1"
+      },
+      "num_2": {
+        "default": "mdi:numeric-2"
+      },
+      "num_3": {
+        "default": "mdi:numeric-3"
+      },
+      "num_4": {
+        "default": "mdi:numeric-4"
+      },
+      "num_5": {
+        "default": "mdi:numeric-5"
+      },
+      "num_6": {
+        "default": "mdi:numeric-6"
+      },
+      "num_7": {
+        "default": "mdi:numeric-7"
+      },
+      "num_8": {
+        "default": "mdi:numeric-8"
+      },
+      "num_9": {
+        "default": "mdi:numeric-9"
+      }
+    },
+    "event": {
+      "received_command": {
+        "default": "mdi:remote"
+      }
+    }
+  },
+  "services": {
+    "send_sirc": {
+      "service": "mdi:remote"
+    }
+  }
+}

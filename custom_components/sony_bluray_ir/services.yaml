@@ -1,0 +1,38 @@
+send_sirc:
+  target:
+    entity:
+      integration: sony_bluray_ir
+      domain: media_player
+  fields:
+    address:
+      required: true
+      example: 7258
+      selector:
+        number:
+          min: 0
+          max: 8191
+          mode: box
+    address_bits:
+      required: true
+      default: 13
+      selector:
+        select:
+          options:
+            - "5"
+            - "8"
+            - "13"
+    command:
+      required: true
+      example: 21
+      selector:
+        number:
+          min: 0
+          max: 127
+          mode: box
+    frames:
+      default: 3
+      selector:
+        number:
+          min: 1
+          max: 20
+          mode: box
